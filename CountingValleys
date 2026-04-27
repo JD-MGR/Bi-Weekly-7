@@ -1,0 +1,15 @@
+public static int countingValleys(int steps, String path) {
+        int sea_level=0,count=0;
+    for(char c:path.toCharArray()){
+       if(c=='U'){
+        sea_level++;
+        if(sea_level==0) count++;
+       }
+       else {
+        sea_level--;
+       }
+    }
+    return count;
+    }
+
+}
